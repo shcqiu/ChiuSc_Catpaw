@@ -53,7 +53,6 @@ var DEFAULT_SITE_ORDER = [
   { key: "nodejs_yidong_4k", customName: "移动" },
   { key: "nodejs_pomo_pan", customName: "原盘" },
   { key: "nodejs_libvio", customName: "立播" },
-  { key: "nodejs_panlian" },
   { key: "nodejs_qsxy123", customName: "臻藏阁" },
   { key: "nodejs_123ypzysq" },
   { key: "nodejs_fourkmp", customName: "4KAV" },
