@@ -46,7 +46,6 @@ var DEFAULT_SITE_ORDER = [
   { key: "nodejs_woniu" },
   { key: "nodejs_jying" },
   { key: "nodejs_gying" },
-  { key: "nodejs_guangyaqsxy" },
   { key: "nodejs_jutou", customName: "剧透" },
   { key: "nodejs_pianku", customName: "片库" },
   { key: "nodejs_qwmkv", customName: "七味" },
