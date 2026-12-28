@@ -126,7 +126,8 @@ var DEFAULT_SITE_ORDER = [
   { key: "nodejs_ximalaya", customName: "喜马拉雅", group: "音乐" },
   { key: "nodejs_yuetingba", customName: "悦听吧", group: "音乐" },
   { key: "nodejs_yitingshu", customName: "易听书网", group: "音乐" },
-  { key: "nodejs_xiaotang", customName: "小唐", group: "短剧" }
+  { key: "nodejs_xiaotang", customName: "小唐", group: "短剧" },
+  { key: "nodejs_labi" }
 ];
 
 // src/util/network.js
@@ -260,6 +261,7 @@ var index_config_default = {
   },
   // 观影：账号密码登录型资源站（其余状态如 cookie/昵称落 DB /gying/ck）
   gying: { username: "", password: "" },
+  labi: { url: "" },
   duoduo: { url: "" },
   ouge: { url: "" },
   huajuan: { url: "" },
